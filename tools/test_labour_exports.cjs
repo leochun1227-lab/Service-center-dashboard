@@ -49,12 +49,20 @@ for (const [index, year] of [2025, 2026].entries()) {
 // Changing page filters must never truncate this all-dealer, two-year export.
 run(`Object.assign(state, {month: '2023', yard: 'Other', type: 'PDI ticket'})`);
 assert.deepEqual(run('buildLabourExportSheets(2026)'), sheets);
-assert.ok(sheets[0].rows.filter(row => row[1] === '2025-01').every(row => row[5] === 0));
-assert.ok(sheets[1].rows.filter(row => row[1] === '2026-12').every(row => row[5] === 0));
+// Test missing months with an explicit empty fixture; live December data is valid.
 // A new calendar year rolls both export sheets forward, with missing months zero-filled.
-const nextYear = run('buildLabourExportSheets(2027)');
+const nextYear = run(`(() => {
+  const original = page.monthlyLabour;
+  try {
+    page.monthlyLabour = {};
+    return buildLabourExportSheets(2027);
+  } finally {
+    page.monthlyLabour = original;
+  }
+})()`);
 assert.equal(nextYear[0].name, 'Monthly_Labour_2026');
 assert.equal(nextYear[1].name, 'Monthly_Labour_2027');
+assert.ok(nextYear[0].rows.slice(1).every(row => row[5] === 0));
 assert.ok(nextYear[1].rows.slice(1).every(row => row[5] === 0));
 assert.equal(run('labourExportYear()'), Number(new Intl.DateTimeFormat('en-AU', {timeZone: 'Australia/Sydney', year: 'numeric'}).format(new Date())));
 // Capture the download through the existing Excel serializer.
