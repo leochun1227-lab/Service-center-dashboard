@@ -61,7 +61,7 @@ HISTORY_SKIP_TICKET_IDS = frozenset(
     for ticket_id in os.getenv("C4C_HISTORY_SKIP_TICKET_IDS", "17967,21699,21710,21711,21864").split(",")
     if ticket_id.strip()
 )
-HISTORY_MAX_FAILURES = max(0, int(os.getenv("C4C_HISTORY_MAX_FAILURES", "10")))
+HISTORY_MAX_FAILURES = max(0, int(os.getenv("C4C_HISTORY_MAX_FAILURES", "50")))
 STATUS_CHANGE_FIELD = "Status/ServiceRequestLifeCycleStatusCode"
 C4C_DATE_RE = re.compile(r"/Date\((-?\d+)\)/")
 ROOT_NODE_RE = re.compile(r"^Root\([^)]+\)$")

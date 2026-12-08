@@ -12,7 +12,7 @@ from openpyxl import Workbook
 
 
 class HistoryFailuresTests(unittest.TestCase):
-    def fetch(self, count, failures, skipped=(), limit=10):
+    def fetch(self, count, failures, skipped=(), limit=50):
         def fake_fetch(ticket_id):
             return ticket_id, [], "HTTP 500" if int(ticket_id) < failures else None
 
@@ -42,7 +42,8 @@ class HistoryFailuresTests(unittest.TestCase):
 
     def test_count_and_percentage_limits(self):
         self.assertEqual(len(self.fetch(100, 10)[0]), 90)
-        for count, failures in [(200, 11), (10, 2), (3, 3)]:
+        self.assertEqual(len(self.fetch(1000, 50)[0]), 950)
+        for count, failures in [(1000, 51), (100, 11), (10, 2), (3, 3)]:
             with self.subTest(count=count, failures=failures), self.assertRaises(SystemExit):
                 self.fetch(count, failures)
 
