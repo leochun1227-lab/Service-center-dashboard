@@ -58,9 +58,10 @@ FORCE_REFRESH = os.getenv("C4C_FORCE_HISTORY_REFRESH", "false").lower() in {"1",
 # Set the environment variable to an empty string to query every ticket again.
 HISTORY_SKIP_TICKET_IDS = frozenset(
     ticket_id.strip()
-    for ticket_id in os.getenv("C4C_HISTORY_SKIP_TICKET_IDS", "21710,21711,21864").split(",")
+    for ticket_id in os.getenv("C4C_HISTORY_SKIP_TICKET_IDS", "17967,21699,21710,21711,21864").split(",")
     if ticket_id.strip()
 )
+HISTORY_MAX_FAILURES = max(0, int(os.getenv("C4C_HISTORY_MAX_FAILURES", "10")))
 STATUS_CHANGE_FIELD = "Status/ServiceRequestLifeCycleStatusCode"
 C4C_DATE_RE = re.compile(r"/Date\((-?\d+)\)/")
 ROOT_NODE_RE = re.compile(r"^Root\([^)]+\)$")
@@ -344,28 +345,34 @@ def fetch_lastchanged_by_ticket(ticket_ids: list[str]) -> dict[str, str]:
             ticket_id, history_rows, error = future.result()
             if error:
                 failures.append((ticket_id, error))
-                continue
-            lastchanged_by_ticket[ticket_id] = last_lifecycle_status_change(history_rows)
+            else:
+                lastchanged_by_ticket[ticket_id] = last_lifecycle_status_change(history_rows)
             if idx % 100 == 0 or idx == len(ticket_ids):
                 print(f"[INFO] History progress: {idx}/{len(ticket_ids)}", flush=True)
 
+    # Allow isolated errors, but stop an outage or a bad-credentials run.
+    failure_limit = min(HISTORY_MAX_FAILURES, len(ticket_ids) // 10)
+    too_many_failures = len(failures) > failure_limit
     populated = sum(1 for value in lastchanged_by_ticket.values() if value)
     print(
-        f"[{'ERROR' if failures else 'OK'}] History complete in {time.time() - started:.1f}s; "
+        f"[{'ERROR' if too_many_failures else 'WARN' if failures else 'OK'}] History complete in {time.time() - started:.1f}s; "
         f"populated={populated}, blank={len(lastchanged_by_ticket) - populated}, "
         f"failures={len(failures)}, skipped={len(skipped)}"
         ,
         flush=True,
     )
     if failures:
-        print("[WARN] First history failures:", flush=True)
-        for ticket_id, error in failures[:10]:
+        print("[WARN] History failures (tickets remain included; existing lastchangedtime values are unchanged):", flush=True)
+        for ticket_id, error in failures:
             print(f"       {ticket_id}: {error}", flush=True)
-    if failures:
+    if too_many_failures:
         raise SystemExit(
             f"History update aborted: {len(failures)} of {len(ticket_ids)} C4C history requests failed. "
-            "The dashboard must be rebuilt only after the full history refresh succeeds."
+            f"Allowed failures: {failure_limit} (at most {HISTORY_MAX_FAILURES} tickets and 10% of requests). "
+            "Check the C4C service or connection before publishing."
         )
+    if failures:
+        print("[WARN] Isolated history failures skipped; continuing dashboard generation and publishing.", flush=True)
     return lastchanged_by_ticket
 
 

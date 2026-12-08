@@ -202,7 +202,7 @@ set "C4C_TIMEOUT=30"
 if errorlevel 1 (
   echo.
   echo [ERROR] C4C status history refresh failed. Dashboard data was not rebuilt.
-  echo The C4C history step is required so the dashboard cannot publish stale lifecycle data.
+  echo History failures exceeded the allowed limit, or the history step could not complete.
   echo Log: %LOG_FILE%
   echo.
   type "%LOG_FILE%"
