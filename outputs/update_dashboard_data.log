@@ -1,7 +1,7 @@
-[Mon 09/11/2026  9:13:24.32] Fetching latest C4C ticket data 
+[Tue 08/12/2026  9:42:53.49] Fetching latest C4C ticket data 
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:14:07,063 - INFO - role=1001 first page rows=1000
+2026-12-08 09:43:34,382 - INFO - role=1001 first page rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
@@ -10,408 +10,423 @@ C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-package
   warnings.warn(
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:14:44,791 - INFO - role=1001 skip=4000 rows=1000
+2026-12-08 09:44:12,120 - INFO - role=1001 skip=1000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:14:53,471 - INFO - role=1001 skip=1000 rows=1000
+2026-12-08 09:44:12,785 - INFO - role=1001 skip=2000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:14:59,472 - INFO - role=1001 skip=3000 rows=1000
+2026-12-08 09:44:13,290 - INFO - role=1001 skip=4000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
+2026-12-08 09:44:14,898 - INFO - role=1001 skip=3000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:15:01,763 - INFO - role=1001 skip=2000 rows=1000
-2026-11-09 09:15:24,552 - INFO - role=1001 skip=5000 rows=1000
+2026-12-08 09:44:48,917 - INFO - role=1001 skip=7000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:15:49,136 - INFO - role=1001 skip=6000 rows=1000
+2026-12-08 09:44:49,549 - INFO - role=1001 skip=5000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:15:57,733 - INFO - role=1001 skip=7000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:15:59,584 - INFO - role=1001 skip=8000 rows=1000
+2026-12-08 09:44:50,204 - INFO - role=1001 skip=6000 rows=1000
+2026-12-08 09:44:52,052 - INFO - role=1001 skip=8000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:16:03,480 - INFO - role=1001 skip=9000 rows=1000
+2026-12-08 09:45:25,427 - INFO - role=1001 skip=10000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:16:36,824 - INFO - role=1001 skip=10000 rows=1000
+2026-12-08 09:45:25,914 - INFO - role=1001 skip=11000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:16:38,822 - INFO - role=1001 skip=13000 rows=1000
+2026-12-08 09:45:30,107 - INFO - role=1001 skip=9000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:16:40,915 - INFO - role=1001 skip=12000 rows=1000
+2026-12-08 09:45:33,999 - INFO - role=1001 skip=12000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:16:43,459 - INFO - role=1001 skip=11000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:17:14,834 - INFO - role=1001 skip=15000 rows=1000
+2026-12-08 09:46:02,066 - INFO - role=1001 skip=14000 rows=1000
+2026-12-08 09:46:03,250 - INFO - role=1001 skip=13000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:17:17,604 - INFO - role=1001 skip=14000 rows=1000
+2026-12-08 09:46:09,927 - INFO - role=1001 skip=15000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:17:21,478 - INFO - role=1001 skip=16000 rows=1000
+2026-12-08 09:46:11,163 - INFO - role=1001 skip=16000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:17:24,907 - INFO - role=1001 skip=17000 rows=1000
+2026-12-08 09:46:38,476 - INFO - role=1001 skip=17000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:17:50,709 - INFO - role=1001 skip=18000 rows=1000
+2026-12-08 09:46:40,523 - INFO - role=1001 skip=18000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:17:58,348 - INFO - role=1001 skip=19000 rows=1000
+2026-12-08 09:46:44,697 - INFO - role=1001 skip=19000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:18:02,606 - INFO - role=1001 skip=20000 rows=1000
+2026-12-08 09:46:48,133 - INFO - role=1001 skip=20000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:18:07,166 - INFO - role=1001 skip=21000 rows=1000
+2026-12-08 09:47:16,066 - INFO - role=1001 skip=21000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:18:31,058 - INFO - role=1001 skip=22000 rows=1000
+2026-12-08 09:47:16,819 - INFO - role=1001 skip=22000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:18:39,922 - INFO - role=1001 skip=23000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:18:44,857 - INFO - role=1001 skip=24000 rows=1000
+2026-12-08 09:47:20,518 - INFO - role=1001 skip=23000 rows=1000
+2026-12-08 09:47:25,507 - INFO - role=1001 skip=24000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:18:49,665 - INFO - role=1001 skip=25000 rows=1000
+2026-12-08 09:47:51,235 - INFO - role=1001 skip=25000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:19:10,979 - INFO - role=1001 skip=26000 rows=1000
+2026-12-08 09:47:55,279 - INFO - role=1001 skip=26000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:19:22,041 - INFO - role=1001 skip=27000 rows=1000
+2026-12-08 09:47:56,479 - INFO - role=1001 skip=27000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:19:28,084 - INFO - role=1001 skip=28000 rows=1000
+2026-12-08 09:48:09,221 - INFO - role=1001 skip=28000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:19:28,906 - INFO - role=1001 skip=29000 rows=1000
+2026-12-08 09:48:43,879 - INFO - role=1001 skip=29000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:19:51,846 - INFO - role=1001 skip=30000 rows=1000
+2026-12-08 09:48:44,031 - INFO - role=1001 skip=31000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:20:04,286 - INFO - role=1001 skip=31000 rows=1000
+2026-12-08 09:48:44,315 - INFO - role=1001 skip=30000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:20:11,740 - INFO - role=1001 skip=33000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:20:12,506 - INFO - role=1001 skip=32000 rows=1000
+2026-12-08 09:48:46,088 - INFO - role=1001 skip=32000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:20:33,553 - INFO - role=1001 skip=34000 rows=1000
+2026-12-08 09:49:19,221 - INFO - role=1001 skip=34000 rows=1000
+2026-12-08 09:49:19,928 - INFO - role=1001 skip=33000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:20:46,799 - INFO - role=1001 skip=35000 rows=1000
+2026-12-08 09:49:21,963 - INFO - role=1001 skip=36000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:20:53,411 - INFO - role=1001 skip=36000 rows=1000
+2026-12-08 09:49:22,604 - INFO - role=1001 skip=35000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:20:54,482 - INFO - role=1001 skip=37000 rows=1000
+2026-12-08 09:49:55,659 - INFO - role=1001 skip=38000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:21:14,617 - INFO - role=1001 skip=38000 rows=1000
-2026-11-09 09:21:24,196 - INFO - role=1001 skip=39000 rows=1000
-2026-11-09 09:21:33,725 - INFO - role=1001 skip=40000 rows=1000
-2026-11-09 09:21:34,222 - INFO - role=1001 skip=41000 rows=882
-2026-11-09 09:21:34,229 - INFO - role=1001 complete, rows=41882, elapsed=488.9s
+2026-12-08 09:49:56,807 - INFO - role=1001 skip=39000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:22:12,058 - INFO - role=40 first page rows=1000
+2026-12-08 09:49:56,946 - INFO - role=1001 skip=37000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
+2026-12-08 09:49:57,921 - INFO - role=1001 skip=40000 rows=1000
+2026-12-08 09:50:31,034 - INFO - role=1001 skip=41000 rows=1000
+2026-12-08 09:50:31,890 - INFO - role=1001 skip=42000 rows=1000
+2026-12-08 09:50:33,806 - INFO - role=1001 skip=43000 rows=425
+2026-12-08 09:50:33,810 - INFO - role=1001 complete, rows=43425, elapsed=459.5s
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
+2026-12-08 09:51:10,281 - INFO - role=40 first page rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:22:45,964 - INFO - role=40 skip=3000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:22:49,040 - INFO - role=40 skip=2000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:22:49,712 - INFO - role=40 skip=1000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:22:49,864 - INFO - role=40 skip=4000 rows=1000
+2026-12-08 09:51:45,098 - INFO - role=40 skip=1000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:23:21,415 - INFO - role=40 skip=6000 rows=1000
+2026-12-08 09:51:45,652 - INFO - role=40 skip=2000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:23:21,988 - INFO - role=40 skip=5000 rows=1000
+2026-12-08 09:51:46,656 - INFO - role=40 skip=4000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:23:25,272 - INFO - role=40 skip=8000 rows=1000
+2026-12-08 09:51:46,694 - INFO - role=40 skip=3000 rows=1000
+2026-12-08 09:52:18,910 - INFO - role=40 skip=6000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:23:26,003 - INFO - role=40 skip=7000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
+2026-12-08 09:52:19,587 - INFO - role=40 skip=5000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:23:56,724 - INFO - role=40 skip=9000 rows=1000
-2026-11-09 09:23:56,995 - INFO - role=40 skip=10000 rows=1000
+2026-12-08 09:52:19,622 - INFO - role=40 skip=8000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:23:58,269 - INFO - role=40 skip=12000 rows=1000
+2026-12-08 09:52:21,683 - INFO - role=40 skip=7000 rows=1000
+2026-12-08 09:52:51,767 - INFO - role=40 skip=9000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:24:00,551 - INFO - role=40 skip=11000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:24:28,842 - INFO - role=40 skip=13000 rows=1000
+2026-12-08 09:52:52,254 - INFO - role=40 skip=11000 rows=1000
+2026-12-08 09:52:52,377 - INFO - role=40 skip=10000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:24:30,772 - INFO - role=40 skip=15000 rows=1000
+2026-12-08 09:52:54,546 - INFO - role=40 skip=12000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:24:32,245 - INFO - role=40 skip=14000 rows=1000
+2026-12-08 09:53:24,524 - INFO - role=40 skip=13000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:24:36,071 - INFO - role=40 skip=16000 rows=1000
+2026-12-08 09:53:25,162 - INFO - role=40 skip=14000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:25:00,913 - INFO - role=40 skip=17000 rows=1000
+2026-12-08 09:53:27,376 - INFO - role=40 skip=15000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:25:03,163 - INFO - role=40 skip=18000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:25:06,890 - INFO - role=40 skip=19000 rows=1000
+2026-12-08 09:53:28,234 - INFO - role=40 skip=16000 rows=1000
+2026-12-08 09:53:57,342 - INFO - role=40 skip=17000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:25:09,399 - INFO - role=40 skip=20000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:25:33,235 - INFO - role=40 skip=21000 rows=1000
+2026-12-08 09:54:02,620 - INFO - role=40 skip=20000 rows=1000
+2026-12-08 09:54:04,431 - INFO - role=40 skip=18000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:25:39,801 - INFO - role=40 skip=22000 rows=1000
+2026-12-08 09:54:08,911 - INFO - role=40 skip=19000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:25:42,185 - INFO - role=40 skip=23000 rows=1000
+2026-12-08 09:54:30,140 - INFO - role=40 skip=21000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:25:45,768 - INFO - role=40 skip=24000 rows=1000
+2026-12-08 09:54:37,319 - INFO - role=40 skip=22000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
+2026-12-08 09:54:39,887 - INFO - role=40 skip=23000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:26:05,919 - INFO - role=40 skip=25000 rows=1000
-2026-11-09 09:26:12,635 - INFO - role=40 skip=26000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:26:17,487 - INFO - role=40 skip=27000 rows=1000
+2026-12-08 09:54:41,878 - INFO - role=40 skip=24000 rows=1000
+2026-12-08 09:55:02,788 - INFO - role=40 skip=25000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:26:21,544 - INFO - role=40 skip=28000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:26:38,543 - INFO - role=40 skip=29000 rows=1000
+2026-12-08 09:55:13,381 - INFO - role=40 skip=27000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:26:45,446 - INFO - role=40 skip=30000 rows=1000
+2026-12-08 09:55:14,754 - INFO - role=40 skip=28000 rows=1000
+2026-12-08 09:55:16,446 - INFO - role=40 skip=26000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:26:50,011 - INFO - role=40 skip=31000 rows=1000
+2026-12-08 09:55:35,751 - INFO - role=40 skip=29000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:26:57,079 - INFO - role=40 skip=32000 rows=1000
+2026-12-08 09:55:47,099 - INFO - role=40 skip=30000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:27:14,612 - INFO - role=40 skip=33000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:27:18,339 - INFO - role=40 skip=34000 rows=1000
+2026-12-08 09:55:47,878 - INFO - role=40 skip=31000 rows=1000
+2026-12-08 09:55:51,526 - INFO - role=40 skip=32000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:27:22,805 - INFO - role=40 skip=35000 rows=1000
+2026-12-08 09:56:08,856 - INFO - role=40 skip=33000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:27:33,182 - INFO - role=40 skip=36000 rows=1000
+2026-12-08 09:56:20,686 - INFO - role=40 skip=34000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:27:50,804 - INFO - role=40 skip=37000 rows=1000
+2026-12-08 09:56:25,222 - INFO - role=40 skip=36000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:27:54,124 - INFO - role=40 skip=38000 rows=1000
+2026-12-08 09:56:25,464 - INFO - role=40 skip=35000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:27:59,359 - INFO - role=40 skip=39000 rows=1000
+2026-12-08 09:56:41,648 - INFO - role=40 skip=37000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:28:06,583 - INFO - role=40 skip=40000 rows=1000
-2026-11-09 09:28:24,049 - INFO - role=40 skip=41000 rows=1000
-2026-11-09 09:28:29,740 - INFO - role=40 skip=42000 rows=1000
-2026-11-09 09:28:30,317 - INFO - role=40 skip=43000 rows=181
-2026-11-09 09:28:30,321 - INFO - role=40 complete, rows=43181, elapsed=416.1s
+2026-12-08 09:56:53,813 - INFO - role=40 skip=38000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:28:57,371 - INFO - role=43 first page rows=1000
+2026-12-08 09:56:59,256 - INFO - role=40 skip=39000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
+2026-12-08 09:57:00,105 - INFO - role=40 skip=40000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
+2026-12-08 09:57:14,241 - INFO - role=40 skip=41000 rows=1000
+2026-12-08 09:57:28,779 - INFO - role=40 skip=42000 rows=1000
+2026-12-08 09:57:33,461 - INFO - role=40 skip=43000 rows=1000
+2026-12-08 09:57:34,561 - INFO - role=40 skip=44000 rows=760
+2026-12-08 09:57:34,565 - INFO - role=40 complete, rows=44760, elapsed=420.8s
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
+2026-12-08 09:58:03,202 - INFO - role=43 first page rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:29:24,945 - INFO - role=43 skip=1000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:29:25,625 - INFO - role=43 skip=3000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:29:26,561 - INFO - role=43 skip=4000 rows=1000
-2026-11-09 09:29:29,324 - INFO - role=43 skip=2000 rows=1000
+2026-12-08 09:58:30,513 - INFO - role=43 skip=3000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:29:50,149 - INFO - role=43 skip=5000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:29:50,974 - INFO - role=43 skip=6000 rows=1000
+2026-12-08 09:58:31,186 - INFO - role=43 skip=4000 rows=1000
+2026-12-08 09:58:31,197 - INFO - role=43 skip=2000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:29:54,695 - INFO - role=43 skip=7000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:30:00,099 - INFO - role=43 skip=8000 rows=1000
+2026-12-08 09:58:31,541 - INFO - role=43 skip=1000 rows=1000
+2026-12-08 09:58:55,341 - INFO - role=43 skip=5000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:30:16,480 - INFO - role=43 skip=9000 rows=1000
+2026-12-08 09:58:57,207 - INFO - role=43 skip=7000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:30:17,223 - INFO - role=43 skip=10000 rows=1000
+2026-12-08 09:58:57,710 - INFO - role=43 skip=6000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:30:23,797 - INFO - role=43 skip=11000 rows=1000
+2026-12-08 09:58:58,627 - INFO - role=43 skip=8000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:30:33,869 - INFO - role=43 skip=12000 rows=1000
+2026-12-08 09:59:23,244 - INFO - role=43 skip=10000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
+2026-12-08 09:59:23,688 - INFO - role=43 skip=9000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:30:46,061 - INFO - role=43 skip=14000 rows=1000
-2026-11-09 09:30:46,727 - INFO - role=43 skip=13000 rows=1000
+2026-12-08 09:59:28,378 - INFO - role=43 skip=11000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:31:04,051 - INFO - role=43 skip=15000 rows=1000
+2026-12-08 09:59:30,968 - INFO - role=43 skip=12000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:31:06,651 - INFO - role=43 skip=16000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:31:17,855 - INFO - role=43 skip=18000 rows=1000
+2026-12-08 09:59:49,476 - INFO - role=43 skip=13000 rows=1000
+2026-12-08 09:59:50,120 - INFO - role=43 skip=14000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:31:24,548 - INFO - role=43 skip=17000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:31:45,462 - INFO - role=43 skip=19000 rows=1000
+2026-12-08 09:59:54,401 - INFO - role=43 skip=15000 rows=1000
+2026-12-08 10:00:05,853 - INFO - role=43 skip=16000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:31:54,461 - INFO - role=43 skip=20000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:32:00,834 - INFO - role=43 skip=21000 rows=1000
+2026-12-08 10:00:15,361 - INFO - role=43 skip=17000 rows=1000
+2026-12-08 10:00:15,440 - INFO - role=43 skip=18000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:32:06,813 - INFO - role=43 skip=22000 rows=1000
+2026-12-08 10:00:19,928 - INFO - role=43 skip=19000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:32:30,913 - INFO - role=43 skip=23000 rows=1000
+2026-12-08 10:00:32,080 - INFO - role=43 skip=20000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:32:32,571 - INFO - role=43 skip=24000 rows=1000
+2026-12-08 10:00:40,816 - INFO - role=43 skip=21000 rows=1000
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-2026-11-09 09:32:36,826 - INFO - role=43 skip=25000 rows=1000
-2026-11-09 09:32:37,110 - INFO - role=43 skip=26000 rows=1000
-2026-11-09 09:33:03,904 - INFO - role=43 skip=28000 rows=687
-2026-11-09 09:33:12,353 - INFO - role=43 skip=27000 rows=1000
-2026-11-09 09:33:12,358 - INFO - role=43 complete, rows=28687, elapsed=282.0s
+2026-12-08 10:00:42,165 - INFO - role=43 skip=22000 rows=1000
+C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+2026-12-08 10:00:46,310 - INFO - role=43 skip=23000 rows=1000
+C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+2026-12-08 10:00:58,277 - INFO - role=43 skip=24000 rows=1000
+C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+2026-12-08 10:01:06,432 - INFO - role=43 skip=25000 rows=1000
+C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\.venv\Lib\site-packages\urllib3\connectionpool.py:1110: InsecureRequestWarning: Unverified HTTPS request is being made to host 'longcui-automobile-cpi-tyrbc1k7.it-cpi010-rt.cpi.cn40.apps.platform.sapcloud.cn'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+2026-12-08 10:01:08,723 - INFO - role=43 skip=26000 rows=1000
+2026-12-08 10:01:13,075 - INFO - role=43 skip=27000 rows=1000
+2026-12-08 10:01:24,887 - INFO - role=43 skip=28000 rows=1000
+2026-12-08 10:01:30,932 - INFO - role=43 skip=29000 rows=617
+2026-12-08 10:01:30,936 - INFO - role=43 complete, rows=29617, elapsed=236.4s
 C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\export_filtered_tickets_with_dealer_resolution.py:489: UserWarning: Parsing dates in %d/%m/%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
   parsed = pd.to_datetime(df["CreatedOn"], errors="coerce")
-2026-11-09 09:33:21,343 - INFO - Excel created: C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\c4c_ticket_table_z007_z010_with_invoice_layout_checked.xlsx (4780 ticket rows)
-2026-11-09 09:33:21,343 - INFO - Done. Ticket rows=4780 not_assigned=63 elapsed=1196.0s
+2026-12-08 10:01:39,366 - INFO - Excel created: C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\c4c_ticket_table_z007_z010_with_invoice_layout_checked.xlsx (5284 ticket rows)
+2026-12-08 10:01:39,366 - INFO - Done. Ticket rows=5284 not_assigned=90 elapsed=1125.1s
 
-[Mon 09/11/2026  9:33:21.79] Enriching invoice data from SAP HANA 
+[Tue 08/12/2026 10:01:39.76] Enriching invoice data from SAP HANA 
 Workbook written: C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\c4c_ticket_table_z007_z010_checked_hana_final.xlsx
-Invoice rows matched: 1553
+Invoice rows matched: 1844
 
-[Mon 09/11/2026  9:33:34.63] Refreshing lastchangedtime from C4C status history 
+[Tue 08/12/2026 10:01:52.22] Refreshing lastchangedtime from C4C status history 
 [WARN] Temporarily skipping C4C history for tickets: 21710, 21711, 21864. Tickets remain included; existing lastchangedtime values are left unchanged.
-[RUN] Fetching status history for 4840 tickets (scope=all)...
-[INFO] History progress: 100/4840
-[INFO] History progress: 200/4840
-[INFO] History progress: 300/4840
-[INFO] History progress: 400/4840
-[INFO] History progress: 500/4840
-[INFO] History progress: 600/4840
-[INFO] History progress: 700/4840
-[INFO] History progress: 800/4840
-[INFO] History progress: 900/4840
-[INFO] History progress: 1000/4840
-[INFO] History progress: 1100/4840
-[INFO] History progress: 1200/4840
-[INFO] History progress: 1300/4840
-[INFO] History progress: 1400/4840
-[INFO] History progress: 1500/4840
-[INFO] History progress: 1600/4840
-[INFO] History progress: 1700/4840
-[INFO] History progress: 1800/4840
-[INFO] History progress: 1900/4840
-[INFO] History progress: 2000/4840
-[INFO] History progress: 2100/4840
-[INFO] History progress: 2200/4840
-[INFO] History progress: 2300/4840
-[INFO] History progress: 2400/4840
-[INFO] History progress: 2500/4840
-[INFO] History progress: 2600/4840
-[INFO] History progress: 2700/4840
-[INFO] History progress: 2800/4840
-[INFO] History progress: 2900/4840
-[INFO] History progress: 3000/4840
-[INFO] History progress: 3100/4840
-[INFO] History progress: 3200/4840
-[INFO] History progress: 3300/4840
-[INFO] History progress: 3400/4840
-[INFO] History progress: 3500/4840
-[INFO] History progress: 3600/4840
-[INFO] History progress: 3700/4840
-[INFO] History progress: 3800/4840
-[INFO] History progress: 3900/4840
-[INFO] History progress: 4000/4840
-[INFO] History progress: 4100/4840
-[INFO] History progress: 4200/4840
-[INFO] History progress: 4300/4840
-[INFO] History progress: 4400/4840
-[INFO] History progress: 4500/4840
-[INFO] History progress: 4600/4840
-[INFO] History progress: 4700/4840
-[INFO] History progress: 4800/4840
-[INFO] History progress: 4840/4840
-[OK] History complete in 3030.2s; populated=3703, blank=1137, failures=0, skipped=3
-[OK] Workbook updated: C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\c4c_ticket_table_z007_z010_checked_hana_final.xlsx (sheets=2, updatedCells=3703)
-
-[Mon 09/11/2026 10:24:10.22] Rebuilding dashboard-data.js 
-Dashboard data written: C:\Users\Leo.Li\Documents\GitHub\Service-center-dashboard\dashboard-data.js
-[OK] Refreshed dashboard-data.js cache version
-[OK] Synced website files to dist
+[RUN] Fetching status history for 5371 tickets (scope=all)...
+[INFO] History progress: 100/5371
+[INFO] History progress: 200/5371
+[INFO] History progress: 300/5371
+[INFO] History progress: 400/5371
+[INFO] History progress: 500/5371
+[INFO] History progress: 600/5371
+[INFO] History progress: 700/5371
+[INFO] History progress: 800/5371
+[INFO] History progress: 900/5371
+[INFO] History progress: 1000/5371
+[INFO] History progress: 1100/5371
+[INFO] History progress: 1200/5371
+[INFO] History progress: 1300/5371
+[INFO] History progress: 1400/5371
+[INFO] History progress: 1500/5371
+[INFO] History progress: 1600/5371
+[INFO] History progress: 1700/5371
+[INFO] History progress: 1800/5371
+[INFO] History progress: 1900/5371
+[INFO] History progress: 2000/5371
+[INFO] History progress: 2100/5371
+[INFO] History progress: 2200/5371
+[INFO] History progress: 2300/5371
+[INFO] History progress: 2400/5371
+[INFO] History progress: 2500/5371
+[INFO] History progress: 2600/5371
+[INFO] History progress: 2700/5371
+[INFO] History progress: 2800/5371
+[INFO] History progress: 2900/5371
+[INFO] History progress: 3000/5371
+[INFO] History progress: 3100/5371
+[INFO] History progress: 3200/5371
+[INFO] History progress: 3300/5371
+[INFO] History progress: 3400/5371
+[INFO] History progress: 3500/5371
+[INFO] History progress: 3600/5371
+[INFO] History progress: 3700/5371
+[INFO] History progress: 3800/5371
+[INFO] History progress: 3900/5371
+[INFO] History progress: 4000/5371
+[INFO] History progress: 4100/5371
+[INFO] History progress: 4200/5371
+[INFO] History progress: 4300/5371
+[INFO] History progress: 4400/5371
+[INFO] History progress: 4500/5371
+[INFO] History progress: 4600/5371
+[INFO] History progress: 4700/5371
+[INFO] History progress: 4800/5371
+[INFO] History progress: 4900/5371
+[INFO] History progress: 5000/5371
+[INFO] History progress: 5100/5371
+[INFO] History progress: 5200/5371
+[INFO] History progress: 5300/5371
+[INFO] History progress: 5371/5371
+[ERROR] History complete in 3452.3s; populated=4196, blank=1173, failures=2, skipped=3
+[WARN] First history failures:
+       17967: HTTP Error 500: Internal Server Error
+       21699: HTTP Error 500: Internal Server Error
+History update aborted: 2 of 5371 C4C history requests failed. The dashboard must be rebuilt only after the full history refresh succeeds.
